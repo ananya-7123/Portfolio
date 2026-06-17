@@ -1,0 +1,30 @@
+.resume-container {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.resume-card {
+  padding: 3rem;
+  text-align: center;
+}
+
+.resume-info {
+  margin-bottom: 2rem;
+}
+
+.resume-info h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.resume-info p {
+  color: var(--text-muted);
+}
+
+.resume-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+}

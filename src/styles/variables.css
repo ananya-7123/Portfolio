@@ -1,0 +1,37 @@
+:root {
+  /* Purple/Lavender Light Theme Colors */
+  --bg-color: #F3F0FF;
+  --card-bg: #FFFFFF;
+  --primary-color: #6D28D9; /* Deep Purple */
+  --secondary-color: #8B5CF6; /* Violet */
+  --accent-color: #C4B5FD; /* Lavender */
+  --text-color: #0F172A;
+  --text-muted: #475569;
+  --border-color: #E2E8F0;
+  
+  /* Shared */
+  --font-primary: 'Inter', system-ui, -apple-system, sans-serif;
+  
+  /* Modern Soft Shadows */
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.05), 0 2px 4px -2px rgb(0 0 0 / 0.05);
+  --shadow-lg: 0 10px 25px -5px rgb(109 40 217 / 0.1), 0 8px 10px -6px rgb(109 40 217 / 0.05);
+  --glow: 0 0 20px rgba(139, 92, 246, 0.3);
+}
+
+[data-theme='dark'] {
+  /* Deep Glowing Purple Dark Theme Colors */
+  --bg-color: #0B041C; /* Extremely dark purple/indigo */
+  --card-bg: #150933; /* Darker purple card */
+  --primary-color: #8B5CF6; /* Vibrant Violet */
+  --secondary-color: #C4B5FD; /* Lavender */
+  --accent-color: #D8B4FE; /* Light pinkish purple */
+  --text-color: #F8FAFC;
+  --text-muted: #94A3B8;
+  --border-color: rgba(139, 92, 246, 0.15); /* Purple-tinted border */
+  
+  /* Shadows & Glow */
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.5), 0 2px 4px -2px rgb(0 0 0 / 0.5);
+  --shadow-lg: 0 10px 30px -5px rgb(139 92 246 / 0.2), 0 8px 10px -6px rgb(0 0 0 / 0.5);
+  --glow: 0 0 35px rgba(139, 92, 246, 0.4);
+}

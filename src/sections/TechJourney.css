@@ -1,0 +1,170 @@
+.roadmap-centered {
+  position: relative;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 3rem 0;
+}
+
+/* Central vertical line */
+.roadmap-centered::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 30px;
+  width: 4px;
+  background: var(--primary-color);
+  border-radius: 4px;
+  box-shadow: 0 0 10px rgba(139, 92, 246, 0.5);
+}
+
+@media (min-width: 768px) {
+  .roadmap-centered::before {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
+
+.roadmap-item {
+  position: relative;
+  margin-bottom: 4rem;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+@media (min-width: 768px) {
+  .roadmap-item {
+    flex-direction: row;
+    justify-content: center;
+  }
+}
+
+/* Big Circular Node */
+.roadmap-node {
+  position: absolute;
+  left: 32px;
+  top: 0;
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  background: var(--bg-color);
+  z-index: 2;
+  transform: translateX(-50%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 0 20px rgba(139, 92, 246, 0.8);
+  border: 3px solid var(--primary-color);
+}
+
+.node-text {
+  color: var(--text-color);
+  font-size: 0.65rem;
+  font-weight: 800;
+  text-align: center;
+  line-height: 1.2;
+  letter-spacing: 1px;
+}
+
+/* Orbit / Semicircle around the node */
+.node-orbit {
+  position: absolute;
+  top: -12px;
+  left: -12px;
+  right: -12px;
+  bottom: -12px;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  border-right-color: var(--primary-color); 
+  transform: rotate(45deg);
+  transition: all 0.3s ease;
+  filter: drop-shadow(0 0 5px rgba(139, 92, 246, 0.5));
+}
+
+.roadmap-item.left .node-orbit {
+  border-right-color: transparent;
+  border-left-color: var(--primary-color);
+}
+
+@media (min-width: 768px) {
+  .roadmap-node {
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+  }
+}
+
+/* Cards / Content */
+.roadmap-card {
+  position: relative;
+  padding: 2.5rem 2rem;
+  border-radius: 16px;
+  background: var(--card-bg);
+  margin-left: 80px;
+  width: calc(100% - 80px);
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  .roadmap-card {
+    width: 40%;
+    margin-left: 0;
+  }
+
+  .roadmap-item.left .roadmap-card {
+    margin-right: 50%; /* Push left */
+    transform: translateX(-40px);
+  }
+
+  .roadmap-item.right .roadmap-card {
+    margin-left: 50%; /* Push right */
+    transform: translateX(40px);
+  }
+}
+
+/* Triangular Pointer */
+.roadmap-pointer {
+  position: absolute;
+  top: 25px;
+  left: -12px;
+  width: 0;
+  height: 0;
+  border-top: 12px solid transparent;
+  border-bottom: 12px solid transparent;
+  border-right: 12px solid var(--primary-color);
+}
+
+@media (min-width: 768px) {
+  .roadmap-pointer {
+    top: 50%;
+    transform: translateY(-50%);
+  }
+
+  .roadmap-item.left .roadmap-pointer {
+    left: auto;
+    right: -12px;
+    border-right: none;
+    border-left: 12px solid var(--primary-color);
+  }
+
+  .roadmap-item.right .roadmap-pointer {
+    left: -12px;
+    border-left: none;
+    border-right: 12px solid var(--primary-color);
+  }
+}
+
+.roadmap-year {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--primary-color);
+  margin-bottom: 0.5rem;
+}
+
+.roadmap-event {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--text-color);
+}
