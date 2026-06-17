@@ -5,9 +5,6 @@ import Card from '../components/Card';
 import Button from '../components/Button';
 import './Resume.css';
 
-// Using the dummy resume file in assets
-import resumeFile from '../assets/resume.pdf';
-
 const Resume = () => {
   return (
     <section id="resume" className="section resume-section">
@@ -25,10 +22,10 @@ const Resume = () => {
                 <p>Updated recently</p>
               </div>
               <div className="resume-actions">
-                <a href={resumeFile} target="_blank" rel="noopener noreferrer" className="custom-btn btn-outline">
+                <a href="/resume.pdf" target="_blank" rel="noopener noreferrer" className="custom-btn btn-outline">
                   <FiEye /> Preview
                 </a>
-                <a href={resumeFile} download="Ananya_Bhui_Resume.pdf" className="custom-btn btn-primary">
+                <a href="/resume.pdf" download="Ananya_Bhui_Resume.pdf" className="custom-btn btn-primary">
                   <FiDownload /> Download Resume
                 </a>
               </div>
